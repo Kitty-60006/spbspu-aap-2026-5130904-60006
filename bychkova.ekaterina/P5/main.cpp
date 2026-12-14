@@ -3,10 +3,10 @@
 #include <iomanip>
 #include <iostream>
 
-#include "../Common/shape.hpp"
-#include "../Common/rectangle.hpp"
-#include "../Common/diamond.hpp"
-#include "../Common/polygon.hpp"
+#include "shape.hpp"
+#include "rectangle.hpp"
+#include "diamond.hpp"
+#include "polygon.hpp"
 
 using namespace bychkova;
 
