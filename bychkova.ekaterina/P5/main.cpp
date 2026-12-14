@@ -2,10 +2,10 @@
 #include <cstddef>
 #include <iomanip>
 #include <iostream>
-#include "diamond.hpp"
-#include "polygon.hpp"
-#include "rectangle.hpp"
-#include "shape.hpp"
+#include "../common/diamond.hpp"
+#include "../common/polygon.hpp"
+#include "../common/rectangle.hpp"
+#include "../common/shape.hpp"
 
 namespace {
   void printFrameRect(const bychkova::rectangle_t &frame)

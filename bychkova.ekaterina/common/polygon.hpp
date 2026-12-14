@@ -5,7 +5,7 @@
 #include "shape.hpp"
 
 namespace bychkova {
-  class Polygon : public Shape {
+  class Polygon: public Shape {
   public:
     Polygon(const Polygon &other);
     Polygon(const point_t *vertices, std::size_t count);

@@ -4,7 +4,7 @@
 #include "shape.hpp"
 
 namespace bychkova {
-  class Rectangle : public Shape {
+  class Rectangle: public Shape {
   public:
     Rectangle(point_t pos, float width, float height);
 

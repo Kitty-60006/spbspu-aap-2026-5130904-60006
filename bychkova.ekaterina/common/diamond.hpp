@@ -4,7 +4,7 @@
 #include "shape.hpp"
 
 namespace bychkova {
-  class Diamond : public Shape {
+  class Diamond: public Shape {
   public:
     Diamond(point_t center, float horizontal_diagonal, float vertical_diagonal);
 
