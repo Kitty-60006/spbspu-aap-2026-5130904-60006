@@ -4,22 +4,21 @@
 #include "shape.hpp"
 
 namespace bychkova {
+  class Diamond : public Shape {
+  public:
+    Diamond(point_t center, float horizontal_diagonal, float vertical_diagonal);
 
-class Diamond : public Shape {
-public:
-  Diamond(point_t center, float horizontal_diagonal, float vertical_diagonal);
+    float getArea() const noexcept override;
+    rectangle_t getFrameRect() const noexcept override;
 
-  float getArea() const noexcept override;
-  rectangle_t getFrameRect() const noexcept override;
-  void move(const point_t &pos) noexcept override;
-  void move(float dx, float dy) noexcept override;
-  void scale(float coefficient) override;
+    void move(const point_t &pos) noexcept override;
+    void move(float dx, float dy) noexcept override;
 
-private:
-  rectangle_t rect_;
-};
+    void scale(float coefficient) override;
 
+  private:
+    rectangle_t rect_;
+  };
 }
 
 #endif
-
