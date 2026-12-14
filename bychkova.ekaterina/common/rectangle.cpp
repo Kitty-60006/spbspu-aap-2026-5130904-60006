@@ -2,7 +2,7 @@
 #include <stdexcept>
 
 bychkova::Rectangle::Rectangle(point_t pos, float width, float height):
-  rect_{ pos, width, height }
+  rect_{pos, width, height}
 {
   if (!(width > 0.0f) || !(height > 0.0f)) {
     throw std::invalid_argument("Rectangle sides must be positive");

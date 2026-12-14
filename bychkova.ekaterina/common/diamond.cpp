@@ -2,7 +2,7 @@
 #include <stdexcept>
 
 bychkova::Diamond::Diamond(point_t center, float horizontal_diagonal, float vertical_diagonal):
-  rect_{ center, horizontal_diagonal, vertical_diagonal }
+  rect_{center, horizontal_diagonal, vertical_diagonal}
 {
   if (!(horizontal_diagonal > 0.0f) || !(vertical_diagonal > 0.0f)) {
     throw std::invalid_argument("Diamond diagonals must be positive");

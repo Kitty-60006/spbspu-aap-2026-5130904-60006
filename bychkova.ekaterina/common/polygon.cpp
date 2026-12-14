@@ -21,7 +21,7 @@ namespace {
     constexpr float centroid_divisor = 3.0f;
 
     const float area2 = doubledSignedArea(vertices, count);
-    bychkova::point_t center{ 0.0f, 0.0f };
+    bychkova::point_t center{0.0f, 0.0f};
 
     if (std::fabs(area2) < area_epsilon) {
       for (std::size_t i = 0; i < count; ++i) {
@@ -62,7 +62,7 @@ bychkova::Polygon::Polygon(const Polygon &other):
 bychkova::Polygon::Polygon(const point_t *vertices, std::size_t count):
   vertices_(nullptr),
   count_(count),
-  center_{ 0.0f, 0.0f }
+  center_{0.0f, 0.0f}
 {
   constexpr std::size_t min_vertices = 3;
   if (vertices == nullptr || count < min_vertices) {
@@ -121,7 +121,7 @@ bychkova::rectangle_t bychkova::Polygon::getFrameRect() const noexcept
       max_y = vertices_[i].y;
     }
   }
-  return rectangle_t{ { (min_x + max_x) / half_divisor, (min_y + max_y) / half_divisor }, max_x - min_x, max_y - min_y };
+  return rectangle_t{{(min_x + max_x) / half_divisor, (min_y + max_y) / half_divisor}, max_x - min_x, max_y - min_y};
 }
 
 void bychkova::Polygon::move(const point_t &pos) noexcept
